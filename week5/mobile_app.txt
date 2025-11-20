@@ -1,0 +1,17 @@
+CREATE TABLE `mobile` (
+  `id` bigint NOT NULL,
+  `mobile_company` varchar(80) NOT NULL,
+  `mobile_name` varchar(80) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
+
+CREATE TABLE `app` (
+  `id` bigint NOT NULL,
+  `app_name` varchar(80) NOT NULL,
+  `app_size` bigint NOT NULL,
+  `mobile_id` bigint NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `mobile_app_fk1_idx` (`mobile_id`),
+  CONSTRAINT `mobile_app_fk1` FOREIGN KEY (`mobile_id`) REFERENCES `mobile` (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3;
+

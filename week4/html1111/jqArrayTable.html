@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">Fill Table</button>
+    <button id="bt2">Empty Table</button>
+    <table border="1" width="40%">
+     <thead>
+         <tr>
+            <th>Row #</th>
+            <th>Product Name</th>
+            <th>Price</th>
+         </tr>
+     </thead>
+     <tbody id="product">
+
+     </tbody>
+    </table>
+    <script type="text/javascript">
+        var arr = [
+            { "name": "Apple", "price": 60 },
+            { "name": "Lemon", "price": 90 }, 
+            { "name": "Cherry", "price": 300 }];
+
+        function fill() {
+           $.each(arr, function (i) {
+            var row = $("<tr></tr>");
+            $("<td></td>").text(i + 1).appendTo(row);
+            $("<td></td>").text(this.name).appendTo(row);
+            $("<td></td>").text(this.price).appendTo(row);
+            $("#product").append(row);
+       });
+
+        }
+        function start() {
+           $("#bt1").click(fill);
+           $("#bt2").click(function() {
+               $("#product").empty();
+           });
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

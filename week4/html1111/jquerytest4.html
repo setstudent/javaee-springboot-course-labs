@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">Get Button</button>
+    <button id="bt2">Set Button</button>
+    <div id="result">Division Area</div>
+    <input type="text" id="input1" value="Type here"/>
+     
+    <script type="text/javascript">
+        function changemessage(){
+              $("#result").text("Changed Division Area");  
+              $("#input1").val("Changed Text Box");
+        }
+        function showmessage() {
+           console.log( $("#result").text());  
+           console.log( $("#input1").val());  
+        }
+        function start() {
+           $("#bt1").click(showmessage);
+           $("#bt2").click(changemessage);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>
+
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+    <form action="javascript:alert('form executed')" method="post" onsubmit="return check();">
+       <button type="submit">Submit</button>
+    </form>
+    <script type="text/javascript">      
+        function check() {
+            var rs = confirm("Do you want to submit the form?");
+            if(rs)
+                return true;
+            else
+                return false;
+        }
+    </script>
+</body>
+</html>

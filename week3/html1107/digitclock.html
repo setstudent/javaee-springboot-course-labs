@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>
+    <button onclick="start()">Start Clock</button>
+    <button onclick="hold()">Stop Clock</button><br/><br/>
+    <span id="clock">Time</span>
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+
+    <script type="text/javascript">
+        var clockId;
+        function updateClock() {
+          var span=document.getElementById("clock");
+          var now=new Date();
+          span.innerText=now.toLocaleDateString()+" "+now.toLocaleTimeString();
+        }
+        var start=function(){
+           clockId= window.setInterval(updateClock,1000);
+        }
+        var hold=function(){
+           window.clearInterval(clockId);
+        }
+    </script>
+    
+</body>
+</html>

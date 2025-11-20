@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employee jQuery Main Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome Employee Main</h1>
+    <button id="btnAdd">Toggle Show Add Form</button>
+    <button id="bt1">Query All Employees</button>
+    <form id="addForm" style="display:none;">
+        <fieldset><legend>新增員工資料</legend>
+        員工編號: <input type="text" id="employeeNumber" value="1803"><br>
+        員工姓氏: <input type="text" id="lastName" value="Peter"><br>
+        員工名字: <input type="text" id="firstName" value="Tsai"><br>
+        分機號碼: <input type="text" id="extension" value="x1234"><br>
+        電子郵件: <input type="text" id="email" value="peter.tsai@example.com"><br>
+        辦公室代號: <input type="text" id="officeCode" value="1"><br>
+        上司編號: <input type="text" id="reportsTo" value="1002"><br>
+        職稱: <input type="text" id="jobTitle" value="Sales Manager"><br>
+        <input type="button" onclick="addEmployee()" value="新增員工">
+        </fieldset>
+    </form>
+    <div id="divEmployeeForm"></div>
+    <table border="1" width="80%">
+        <thead>
+            <tr>
+                <th>員工編號</th><th>員工姓氏</th><th>員工名字</th>
+                <th>分機號碼</th><th>電子郵件</th><th>辦公室代號</th>
+                <th>上司編號</th><th>職稱</th><th>Action</th>                
+            </tr>
+        </thead>
+        <tbody id="empTable">
+        </tbody>
+    </table>
+    <script src="./js/employee.js">    
+    </script>
+</body>
+
+</html>

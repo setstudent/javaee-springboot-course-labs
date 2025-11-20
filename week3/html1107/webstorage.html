@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="store()">Save</button>
+    <button onclick="read()">Read</button>
+    <script type="text/javascript">
+        function store() {
+            localStorage.setItem("name", "Alice");
+            sessionStorage.setItem("sessionName", "Bob");
+            alert("Data Stored");
+        }
+
+        function read() {
+            const name = localStorage.getItem("name");
+            const sessionName = sessionStorage.getItem("sessionName");
+            alert("Local Storage Name: " + name + "\nSession Storage Name: " + sessionName);
+        }        
+    </script>
+</body>
+
+</html>

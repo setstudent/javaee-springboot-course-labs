@@ -1,0 +1,53 @@
+create view CutomerOrderDetails
+as
+select cst.customerNumber,cst.customerName,cst.contactFirstName,cst.phone,cst.city,cst.addressLine1,
+      ods.orderNumber,ods.orderDate,ods.requiredDate,ods.status,
+      det.priceEach,det.quantityOrdered,det.productCode,
+      pts.productName,pts.buyPrice
+from classicmodels.customers as cst
+inner join classicmodels.orders as ods
+on cst.customerNumber=ods.customerNumber
+inner join classicmodels.orderdetails as det
+on ods.orderNumber=det.orderNumber
+inner join classicmodels.products as pts
+on det.productCode=pts.productCode
+
+
+select * from classicmodels.employees
+where officecode 
+in(
+SELECT officecode
+FROM classicmodels.offices
+where country='usa')
+
+
+select emps.employeeNumber,emps.firstName,emps.extension,emps.email ,
+      cst.customerNumber,cst.customerName,cst.contactFirstName,cst.phone,cst.addressLine1
+from classicmodels.employees as emps
+inner join classicmodels.customers as cst
+on emps.employeeNumber=cst.salesRepEmployeeNumber
+order by emps.employeeNumber
+
+
+create view vOfficeEmployee
+as
+select ofc.officeCode,ofc.city,ofc.phone,
+   emps.employeeNumber,emps.firstName,emps.extension,emps.email
+from classicmodels.offices as ofc
+inner join classicmodels.employees as emps
+on ofc.officeCode=emps.officeCode
+
+
+
+set autocommit=0;
+
+update  classicmodels.employees
+set extension='0x789', officeCode='3'
+where employeeNumber=1703;
+
+-- commit;
+-- set autocommit=1;
+
+-- rollback;
+
+

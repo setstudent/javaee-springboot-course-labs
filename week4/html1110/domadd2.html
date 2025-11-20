@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="addElement()">Add Element</button>
+    <table id="dataTable" border="1" width="30%" style="display: none;">
+        <thead>
+            <tr>
+                <th>Row #</th>
+                <th>姓名</th>
+                <th>年齡</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+    
+    <script>
+        var persons = [
+            { name: "張三", age: 25 },
+            { name: "李四", age: 30 },
+            { name: "王五", age: 28 }
+        ];
+        function addElement() {
+            persons.forEach(function(person,index) {
+                var table = document.getElementById('dataTable').getElementsByTagName('tbody')[0];
+                document.getElementById('dataTable').style.display = '';
+                var newRow = table.insertRow();
+                
+                var rowNum = newRow.insertCell(0);
+                var nameCell = newRow.insertCell(1);
+                var ageCell = newRow.insertCell(2);
+                
+                rowNum.innerHTML = index + 1;
+                nameCell.innerHTML = person.name;
+                ageCell.innerHTML = person.age;
+            });
+        }
+
+    </script>
+
+</body>
+
+</html>

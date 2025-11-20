@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">First Button</button>
+    <div class="great-grand-parent">
+        <div class="grand-parent">
+            <ul class="parent">
+                <li class="child-one">Child One</li>
+                <li class="child-two">Child Two</li>
+            </ul>
+        </div>
+        <div class="grand-parent">
+            <ul class="parent">
+                <li class="child-three">Child Three</li>
+                <li class="child-four">Child Four</li>
+            </ul>
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        function showmessage() {
+            $( ".grand-parent" ).find("li").css( "border", "2px solid red" );
+        }
+        function start() {
+            $("#bt1").click(showmessage);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

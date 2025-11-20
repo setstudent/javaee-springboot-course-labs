@@ -1,0 +1,30 @@
+ <!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="utf-8">
+    <title>Add Bootstrap CSS Demo</title>
+
+    <link th:href="@{./css/bootstrap.min.css}" rel="stylesheet" />
+</head>
+
+<body>
+   <div class="container">
+       <h1>Thymeleaf swith case demo</h1>              
+       <table class="table">
+            <tr th:each="user : ${users}">    
+            <td> <h3 th:utext="${user.userName}"></h3></td>
+            <td>           
+            <div th:switch="${user.role}">
+                <p th:case="'ADMIN'">User is an administrator</p>
+                <p th:case="'MANAGER'">User is a manager</p>
+                <p th:case="'GUEST'">User is a guest</p>
+                <!-- * for default case -->
+                <p th:case="*">User is some other thing</p>
+            </div>
+            </td> 
+            </tr>          
+        </table>
+    </div>
+</body>
+</html>

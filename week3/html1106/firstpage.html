@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="./css/basis.css" rel="stylesheet"/>
+
+</head>
+<body style="background-color: antiquewhite;background-image: url('./images/img8.jpg');background-size: cover;background-repeat: no-repeat;">
+    <h1>Welcome to My First Page</h1>
+    <p>This is a simple HTML page.</p>
+    <p class="big" style="margin-left: 100px;margin-top: 100px;">This is a 2nd Line HTML page.</p>
+    <span class="big"> This is a span element. </span>
+    <p class="purple"> This is a purple paragraph. </p>
+    <p class="pink"> This is a pink paragraph. </p>
+    <p id="score">70</p>
+    <script type="text/javascript">
+      var scoreElement = document.getElementById("score");
+      //alert(scoreElement.innerText);
+      scoreElement.innerText = "100";
+    </script>
+</body>
+</html>

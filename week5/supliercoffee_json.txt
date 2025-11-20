@@ -1,0 +1,28 @@
+{
+        "supId": 10,
+        "supName": "Fake Company Co.,",
+        "street": "Kung Yuan",
+        "city": "Taipei",
+        "state": "TW",
+        "zip": "100",
+        "coffees": [
+            {
+                "cofName": "Fake CA",
+                "price": 50.0,
+                "sales": 5,
+                "total": 10,
+                "supplier":{
+                     "supId": 10
+                }
+            },
+            {
+                "cofName": "Fake CB",
+                "price": 49.0,
+                "sales": 15,
+                "total": 20,
+                 "supplier":{
+                     "supId": 10
+                }
+            }
+        ]
+    }

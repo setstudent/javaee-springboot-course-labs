@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">Hide test id</button>
+    <button id="bt2">Hide test class</button>
+    <button id="bt3">show all</button>
+    <p id="test">p id 標籤段落</p>
+    <p class="test">p class標籤段落</p>
+    
+    <script type="text/javascript">
+        function showAll() {
+            $("#test").show();
+            $(".test").show();
+        }
+        function hideClass() {
+            $(".test").hide();
+        }   
+        function hideId() {
+            $("#test").hide();
+        }
+        function start() {
+           $("#bt1").click(hideId);
+           $("#bt2").click(hideClass);
+           $("#bt3").click(showAll);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

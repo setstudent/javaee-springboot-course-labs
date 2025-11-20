@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>
+
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+     <button onclick="showchild()">show children</button>
+     <p id="foo"> <!– 有換行 --!>
+         <span>First span</span>
+    </p>
+
+
+    <script type="text/javascript">      
+        function showchild() {
+            // 取得 id 為 foo 的 HTML 元素
+            var fooDOM = document.getElementById('foo');
+            // 取得 fooDOM 下面所有的子元素
+            var children = fooDOM.children;
+            // 輸出 3
+            console.log(children.length)
+            // 輸出 <p>P1</p>
+            //      <span>Span1</span>
+            //      <p>P2</p>
+            for(var i=0; i<children.length; i++){
+                console.log(children[i].nodeName+"->"+children[i].innerHTML);
+            }          
+        }
+    </script>
+</body>
+</html>

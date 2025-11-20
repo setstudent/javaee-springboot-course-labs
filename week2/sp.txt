@@ -1,0 +1,10 @@
+delimiter $$
+create procedure spSupplierCoffee(spName varchar(80))
+begin
+	select * from classicmodels.coffees
+	where sup_id in
+		(select sup_id
+			from classicmodels.suppliers
+				where SUP_NAME=spName);
+end$$
+delimiter ;

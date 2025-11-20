@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">First Button</button>
+
+    <script type="text/javascript">
+        function showstatus() {
+            var str = { "email": "rose@gmail.com", "id": "304", "name": "rose" }
+            $.ajax({
+                method: 'POST',
+                url: 'http://localhost:8080/mvjqrs1112/api/service/status', //設定資料的網址
+                contentType: 'application/json;charset=UTF-8',
+                dataType: "json", //設定回傳的資料格式
+                data: JSON.stringify(str),
+                statusCode: { //依不同StatusCode執行不同邏輯                        
+                    201: function (res, stausText, xhr) {
+                        alert("201-Location=" +
+                            //透過res取出Response Header
+                            res.getResponseHeader("Location"));
+                    },
+                    404: function () {
+                        alert("Page Not Found!");
+                    },
+                    304: function () {
+                        alert("Data Not Modified!");
+                    },
+                    500: function (xhr, statusText, err) {
+                        alert(xhr.responseText);
+                    }
+                },
+                success: onSuccess //設定當Ajax要求成功時所要執行的函式
+            });
+        
+        }
+        function onSuccess(data) {
+           // alert("Success:" + JSON.stringify(data));
+            if(data!=undefined)
+              alert(JSON.stringify(data));
+
+        }
+        function start() {
+            $("#bt1").click(showstatus);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

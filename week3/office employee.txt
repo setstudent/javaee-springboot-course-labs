@@ -1,0 +1,50 @@
+  {
+     "officeCode": "8",
+    "phone": "+886 2 23826015",
+    "postalCode": "100",
+    "territory": "ASIA",
+    "addressLine1": "Kung yuan road",
+    "addressLine2": "",
+    "city": "Taiwan",
+    "country": "TW",
+    "employees": [
+      {
+        "email": "dannychen@classicmodelcars.com",       
+        "employeeNumber": 1800,
+        "extension": "x2312",
+        "firstName": "danny",
+        "jobTitle": "Sales Rep",
+        "lastName": "chen",
+        "reportsTo": 1102,
+        "office":{
+            "officeCode": "8",
+            "phone": "+886 2 23826015",
+            "postalCode": "100",
+            "territory": "ASIA",
+            "addressLine1": "Kung yuan road",
+            "addressLine2": "",
+            "city": "Taiwan",
+            "country": "TW"
+        }
+      },
+      {
+        "email": "cindylin@classicmodelcars.com",        
+        "employeeNumber": 1801,
+        "extension": "x103",
+        "firstName": "cindy",
+        "jobTitle": "Sales Rep",
+        "lastName": "lin",
+        "reportsTo": 1102,
+         "office":{
+            "officeCode": "8",
+            "phone": "+886 2 23826015",
+            "postalCode": "100",
+            "territory": "ASIA",
+            "addressLine1": "Kung yuan road",
+            "addressLine2": "",
+            "city": "Taiwan",
+            "country": "TW"
+        }
+      }
+    ]   
+  }

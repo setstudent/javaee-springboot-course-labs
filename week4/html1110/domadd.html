@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="addElement()">Add Element</button>
+
+    <ul id="firstUL">
+    </ul>
+    <script>
+        function addElement() {
+            // 取得 id 為 firstUL 的 HTML 元素
+            var head = document.getElementById('firstUL');
+            for (var i = 1; i <= 3; i++) {
+                li01 = document.createElement("li");
+                li01.innerHTML = "<b>顯示的文字 " + i + "</b>";
+                head.appendChild(li01);
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

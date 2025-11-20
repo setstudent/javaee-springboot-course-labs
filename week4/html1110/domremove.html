@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="removeBtn()">Remove List</button>
+    <button onclick="removeTableBtn()">Remove Table</button>
+    <ul id="firstUL"><li>1</li><li>2</li><li>3</li></ul>
+    <table id="myTable" border="1">
+        <tr>
+            <td>Row 1 Cell 1</td>
+            <td>Row 1 Cell 2</td>
+        </tr>
+        <tr>
+            <td>Row 2 Cell 1</td>
+            <td>Row 2 Cell 2</td>
+        </tr>
+    </table>
+
+    <script type="text/javascript">
+        function removeBtn() {
+           var head = document.getElementById('firstUL');
+            // 刪除 <li> 3 </li>
+            head.removeChild(head.childNodes[1]);
+
+        }
+
+        function removeTableBtn() {
+            var table = document.getElementById("myTable");
+            table.deleteRow(0);
+        }
+    </script>
+</body>
+
+</html>

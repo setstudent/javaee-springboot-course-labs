@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="showid1()">show parent-id1</button>
+    <button onclick="showid2()">show class test</button>
+    <div id="parent-id1">
+        <p>hello word1</p>
+        <p class="test">hello word2</p>
+        <p class="test">hello word3</p>
+    </div>
+
+    <div id="parent-id2">
+        <p>hello word4</p>
+        <p class="test">hello word5</p>
+        <p class="test">hello word6</p>
+    </div>
+
+    <script type="text/javascript">
+        function showid1() {
+            // 取得 id 為 parent-id 的 HTML 元素
+            var parentDOM = document.getElementById('parent-id1');
+            // 取得 parentDOM 下面所有 class 是 test 的 HTML 元素
+            var test = parentDOM.getElementsByClassName('test');
+            // 輸出 2
+            console.log(test.length)
+            // 輸出 <p class="test">hello word2</p>
+            for(var i=0; i<test.length; i++){
+                console.log(test[i].innerText);
+            }          
+
+        }
+
+        function showid2() {
+            var test = document.getElementsByClassName('test');
+            // 輸出 2
+            console.log(test.length)
+            // 輸出 <p class="test">hello word2</p>
+            for(var i=0; i<test.length; i++){
+                console.log(test[i].innerText);
+            }          
+        }
+    </script>
+</body>
+
+</html>

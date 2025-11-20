@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    Number:<input type="text" id="num1" value="10" style="background-color: aqua;"/><br/>
+    <button id="bt1">First Button</button><br/>
+     <img id="img1" src="../html1107/images/img11.jpg" alt="Flower" width="200" height="150"/>
+    <script type="text/javascript">
+        function showmessage() {
+            console.log($("#img1").attr("src"));
+        }
+        function start() {
+           $("#num1").blur(function(){
+                 $("#num1").css("background-color", "white");            
+           });
+            $("#num1").focus(function(){
+                 $("#num1").attr("style", "background-color: yellow");            
+           });
+           $("#bt1").click(showmessage);
+           $("#img1").hover(
+                function() {
+                    $(this).attr("src", "../html1107/images/img12.jpg");
+                },
+                function() {
+                    $(this).attr("src", "../html1107/images/img11.jpg");
+                }
+            );
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

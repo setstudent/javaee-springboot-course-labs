@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Create New Customer</title>
+</head>
+<body>
+<a href="customerCreate">新增顧客</a>
+<table border="1" width="30%">
+  <tr>  
+  <th>姓名</th>
+  <th>地址</th>
+  <th>重量</th>
+  <th></th>
+ </tr>
+    <tr th:each="customer : ${customers} ">      
+        <td th:text="${customer.name}">Ben</td>
+        <td th:text="${customer.address}">Fu Jen</td>
+        <td th:text="${customer.weight}">56</td>
+        <td><a th:href="@{customerUpdate(id=${customer.name})}">修改</a> 
+        <a th:href="@{customerDelete(id=${customer.name})}">刪除</a></td>
+    </tr>
+</table>
+
+</body>
+</html>

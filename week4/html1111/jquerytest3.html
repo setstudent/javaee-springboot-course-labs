@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <style>
+        .intro {
+            color: blue;
+            font-size: 28px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">First Button</button>
+    <button id="bt2">Add intro Class Button</button>
+    <p>1st</p>
+    <p>2nd</p>
+    <p>3rd</p>
+    <script type="text/javascript">
+        function addIntroClass() {
+            $("p:first").addClass("intro");
+        }   
+        function showCSS() {
+            $("p").each(function(index){
+                $(this).css("color","red");
+                let txt=$(this).text();
+                console.log("第 "+(index+1)+" 個段落內容為: "+txt);
+            });
+        }
+        function start() {
+           $("#bt1").click(showCSS);
+           $("#bt2").click(addIntroClass);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

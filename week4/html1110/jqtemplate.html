@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First jQuery Page</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button id="bt1">First Button</button>
+
+    <script type="text/javascript">
+        function showmessage() {
+            alert("Hello jQuery");
+        }
+        function start() {
+           $("#bt1").click(showmessage);
+        }
+        $(document).ready(start);
+    </script>
+</body>
+
+</html>

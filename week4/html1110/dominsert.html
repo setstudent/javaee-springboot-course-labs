@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="insertBtn()">Insert Text</button>
+    <div id="foo"><span id="s1">hello</span><span id="s2">world</span></div>
+
+    <script>
+        function insertBtn() {
+        // 取得目前頁面上的 foo 元素
+        var foo = document.getElementById('foo');
+
+        // 取得目前頁面上的 s1 元素
+        var s1 = document.getElementById('s1');
+        // 取得目前頁面上的 s2 元素
+        //var s2 = document.getElementById('s2');
+          var s2= document.createElement("span");
+              s2.innerHTML = "<b> 插入之span </b>";
+
+        // 將 s2 元素放到 foo 元素中的 s1 子元素前面
+        foo.insertBefore(s2, s1);
+
+        // 顯示 <span id="s2">world</span><span id="s1">hello</span>
+        //alert(foo.innerHTML);
+        }
+    </script>
+
+</body>
+
+</html>

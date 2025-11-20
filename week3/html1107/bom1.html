@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>
+
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+    輸入網址: <input type="text" id="urlInput" value="https://www.example.com"/><br/><br/>
+    <button onclick="openwin()">Open a New Window</button>
+    <button onclick="openNav()">Navigation</button>
+    <script type="text/javascript">      
+       function openwin(){
+           window.open("https://tw.yahoo.com", "_blank", "width=600,height=400");
+       }
+       function openNav() {
+           // Code to open navigation
+              window.location.href = document.getElementById("urlInput").value;
+       }
+    </script>
+</body>
+</html>

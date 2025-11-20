@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+        #elem {
+            position: relative;
+            left: 100px;
+            top: 150px;
+            height: 100px;
+        }
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <button onclick="readAttribute()">Read www.gjun.com</button>
+     <button onclick="writeAttribute()">Write www.gjun.com</button>
+    <a id="foo" href="http://www.gjun.com/" target="_blank" data-foo> www.gjun.com</a>
+    <div id="elem" style="top:50px;font-size: 24px;">CSS Property Test</div>
+    <script>
+        function writeAttribute() {
+            var foo = document.getElementById('foo');
+            var url=prompt("請輸入新的網址", "http://www.example.com/");
+            foo.setAttribute('href', url);
+        }
+        function readAttribute() {
+            // 取得目前頁面上的 foo 元素
+            var foo = document.getElementById('foo');
+
+            // 顯示 null
+            alert(foo.getAttribute('xyz'));
+
+            // 顯示 http://www.gjun.com/
+            alert(foo.getAttribute('href'));
+
+            // 顯示 _blank
+            alert(foo.getAttribute('target'));
+
+            // 顯示 "" 空字串
+            alert(foo.getAttribute('data-foo'));
+
+        }
+        var elem = document.getElementById('elem');
+        // 顯示100px
+        var computed = window.getComputedStyle(elem);
+        alert(computed.height);
+        // 顯示50px
+        alert(computed.top);
+    </script>
+
+</body>
+
+</html>

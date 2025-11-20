@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>  
+</head>
+<body>
+    <button onclick="start()">Start</button>
+    <button onclick="hold()">Stop</button><br/><br/>
+    <img id="pic" src="./images/img12.jpg" width="480" height="400"/>
+   
+
+    <script type="text/javascript">
+        var picArray=[
+            "./images/img7.jpg", "./images/img8.jpg", "./images/img9.jpg",
+            "./images/img10.jpg", "./images/img11.jpg", "./images/img12.jpg"
+        ];
+        var clockId;
+        var picIndex=0;
+        function updateImage() {
+          var pic=document.getElementById("pic");
+          pic.src=picArray[picIndex];
+          picIndex++;
+          picIndex=picIndex % picArray.length;
+        }
+        var start=function(){
+           clockId= window.setInterval(updateImage,3000);
+        }
+        var hold=function(){
+           window.clearInterval(clockId);
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My First Page</title>
+    <style>
+    </style>
+    <link href="#" rel="stylesheet" />
+
+</head>
+
+<body>
+    <h1>Welcome to My Page</h1>
+    <button onclick="modify()">modify child</button>
+        <div id="outer">
+            <div id="inner">blah</div>
+        </div>
+        <script>
+            var modify = function () {
+                var outerDiv = document.getElementById('outer');
+                var divs = document.getElementsByTagName('div');
+                // 顯示 2
+                //alert(divs.length);
+                // 清空 outer 下的節點
+                //outerDiv.innerHTML = '';
+                // 顯示 1
+                //alert(divs.length);
+                for (var i = 0; i < divs.length; i++) {
+                    console.log(divs[i].innerHTML);
+                }
+            }
+        </script>
+
+</body>
+
+</html>

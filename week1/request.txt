@@ -1,0 +1,3 @@
+String name=request.getParameter("username");
+String pass=request.getParameter("password");
+response.getWriter().append("Name: "+name).append(" Password: "+pass);

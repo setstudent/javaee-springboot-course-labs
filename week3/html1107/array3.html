@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Page</title>
+    <style>         
+    </style>
+    <link href="#" rel="stylesheet"/>
+
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+    
+    <script type="text/javascript">   
+       var values = [10, 20, 30, 40, 50];
+       var search=prompt("Search Value:");
+       var index = values.indexOf(parseInt(search));
+       if (index !== -1) {
+           document.write("Value found at index: " + index);
+           values.splice(index, 1);
+           document.write("<br>Updated Array: " + values);
+
+       } else {
+           document.write("Value not found");
+       }
+    </script>
+</body>
+</html>
